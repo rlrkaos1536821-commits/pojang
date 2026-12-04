@@ -1,0 +1,13 @@
+/.vendor/
+/.venv/
+/build/
+/dist/
+/tmp/
+/output/
+__pycache__/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
